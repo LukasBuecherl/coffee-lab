@@ -15,16 +15,16 @@ A personal laboratory for dialing in coffee, one delicious shot at a time.
 
 ## 🫘 Current coffee selection
 
-**6 coffees · 5 roasters · 6 sealed bags** (at inventory report)
+**6 coffees · 5 roasters · 5 frozen bags · 1 not frozen** (at inventory report)
 
 | Coffee | Origin | Status |
 |---|---|---|
-| [Speicherstadt — Frischer Wind](coffees/frischer-wind.md) | Germany (roaster); bean origins unknown | Sealed |
-| [Cottage Roasters — Simony](coffees/simony.md) | Colombia, Huila | Sealed |
-| [Speicherstadt — Sommer](coffees/sommer.md) | Bean origins unknown | Sealed |
-| [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](coffees/guji-hambela.md) | Ethiopia, Guji, Hambela | Sealed |
-| [Four Barrel — El Salvador Lagunetas](coffees/lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Sealed |
-| [Ritual — Goth Summer](coffees/goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Sealed |
+| [Speicherstadt — Frischer Wind](coffees/frischer-wind.md) | Germany (roaster); bean origins unknown | Frozen 2026-12-29 |
+| [Cottage Roasters — Simony](coffees/simony.md) | Colombia, Huila | Frozen 2026-12-29 |
+| [Speicherstadt — Sommer](coffees/sommer.md) | Bean origins unknown | Frozen 2026-12-29 |
+| [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](coffees/guji-hambela.md) | Ethiopia, Guji, Hambela | Frozen 2026-12-29 |
+| [Four Barrel — El Salvador Lagunetas](coffees/lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Frozen 2026-12-29 |
+| [Ritual — Goth Summer](coffees/goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Not frozen |
 
 ```mermaid
 pie showData
@@ -58,16 +58,16 @@ Source: [Ritual Goth Summer](https://ritualcoffee.com/shop/coffee/goth-summer-se
 
 ## 🗓️ Freshness & opening queue
 
-Planning date: 2026-12-29. All six bags were reported sealed; storage temperature and packaging atmosphere are unknown. Priority assumes room-temperature storage and is provisional.
+Planning date: 2026-12-29. Five bags were frozen on 2026-12-29; Goth Summer remains unfrozen. Opening not confirmed. Priority now guides thawing, not urgency for frozen bags.
 
 | Priority | Coffee | Date evidence | Suggested action |
 |---:|---|---|---|
 | 1 | Goth Summer | Roasted Sep 15, 2026 | Open now; oldest confirmed roast |
-| 2 | Lagunetas | Roasted Sep 27, 2026 | Open next or freeze now |
-| 3 | Guji Hambela | Roasted Sep 29, 2026 | Open soon or freeze |
-| 4 | Simony Geisha | Best before Oct 6, 2027 | Check roast date; freeze sealed or in airtight portions now if saving |
-| 5 | Frischer Wind | Best before Nov 3, 2027 | Check roast date; keep sealed or freeze |
-| TBD | Sommer | Best before Sep 23, 2027; roast date unknown | Check roast date before ranking; freeze if not using soon |
+| 2 | Lagunetas | Roasted Sep 27, 2026 | Thaw next after Goth Summer |
+| 3 | Guji Hambela | Roasted Sep 29, 2026 | Keep frozen until needed |
+| 4 | Simony Geisha | Best before Oct 6, 2027 | Keep frozen; reserve for grinder upgrade if desired |
+| 5 | Frischer Wind | Best before Nov 3, 2027 | Keep frozen; roast date unknown |
+| TBD | Sommer | Best before Sep 23, 2027; roast date unknown | Keep frozen; roast date unknown |
 
 The three confirmed September roast dates are already roughly three months old. Goth Summer original bag weight: 10.5 oz (approximately 298 g). Freshness is not a safety expiration date. Best-before dates cannot establish roast dates or peak flavor. Light roasts often benefit from longer rest than darker roasts, but there is no universal peak window. Aim to finish opened bags within about 2–4 weeks for flavor, sooner if quality declines. Freeze airtight portions of beans not planned for near-term use; thaw sealed before opening or grind individual frozen doses if suitable. Avoid repeated thawing and condensation. Reorder when roast dates, storage and opening dates are confirmed.
 
