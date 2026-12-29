@@ -7,3 +7,13 @@
 - Remaining quantity: unknown
 - Shots: none recorded
 - Confirmed recipe: none
+
+## Proposed starting espresso recipe
+
+- Dose: 17.5 g
+- Yield: 30 g
+- Ratio: 1:1.71
+- Temperature: 92.2–93.3 °C
+- Time: 30 s
+
+Starting targets only; no shots tested. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus settings TBD from actual shots.
