@@ -1,6 +1,6 @@
 # Speicherstadt — Sommer
 
-- Status: unopened / sealed at inventory report
+- Status: Frozen 2026-12-29 (user confirmed); previously sealed
 - Origin: Bean origins unknown
 - Details: 100% Arabica blend; 250 g; acidity 2/4, intensity 2/4; light mouthfeel; green apple, lime, hibiscus, guava, sultanas, cherry (label transcription). Best before 2027-09-23 (user confirmed); roast date unknown. Online verification pending.
 - Source: user bag photographs and earlier conversation research; [roaster reference](https://speicherstadt-kaffee.de/).
