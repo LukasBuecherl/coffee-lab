@@ -13,6 +13,31 @@ A personal laboratory for dialing in coffee, one delicious shot at a time.
 | Espresso machine | Lelit Bianca V3 |
 | Grinder | Fellow Opus |
 
+## 🫘 Current coffee selection
+
+**6 coffees · 5 roasters · 6 sealed bags** (at inventory report)
+
+| Coffee | Origin | Status |
+|---|---|---|
+| [Speicherstadt — Frischer Wind](coffees/frischer-wind.md) | Germany (roaster); bean origins unknown | Sealed |
+| [Cottage Roasters — Simony](coffees/simony.md) | Colombia, Huila | Sealed |
+| [Speicherstadt — Sommer](coffees/sommer.md) | Bean origins unknown | Sealed |
+| [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](coffees/guji-hambela.md) | Ethiopia, Guji, Hambela | Sealed |
+| [Four Barrel — El Salvador Lagunetas](coffees/lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Sealed |
+| [Ritual — Goth Summer](coffees/goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Sealed |
+
+```mermaid
+pie showData
+ title Coffee collection by roaster (bags)
+ "Speicherstadt" : 2
+ "Cottage Roasters" : 1
+ "MY Coffee" : 1
+ "Four Barrel" : 1
+ "Ritual" : 1
+```
+
+Counts are bags, not remaining grams. See individual profiles for label details and verification caveats.
+
 ## 🔬 The dial-in loop
 
 ```mermaid
