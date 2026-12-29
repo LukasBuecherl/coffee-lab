@@ -1,6 +1,6 @@
 # MY Coffee — Ethiopia Guji 1 Anaerobic Hambela
 
-- Status: unopened / sealed at inventory report
+- Status: Frozen 2026-12-29 (user confirmed); previously sealed
 - Origin: Ethiopia, Guji, Hambela
 - Details: Light roast; anaerobic designation; stone fruit, red wine, rose; roast date 2026-09-29 (user confirmed). Earlier lookup reported matching shop listing.
 - Source: user bag photographs and earlier conversation research; [roaster reference](https://www.mycoffeeroastery.com/shop).
