@@ -38,6 +38,24 @@ pie showData
 
 Counts are bags, not remaining grams. See individual profiles for label details and verification caveats.
 
+### Goth Summer — blend composition
+
+```mermaid
+pie showData
+ title Goth Summer — reported blend composition
+ "Costa Rica — Producer’s Pride" : 1
+ "Ethiopia — Keffa" : 1
+ "Mexico — Coatepec" : 1
+```
+
+| Component | Reported share |
+|---|---:|
+| Costa Rica — Producer’s Pride | ⅓ |
+| Ethiopia — Keffa | ⅓ |
+| Mexico — Coatepec | ⅓ |
+
+Source: [Ritual Goth Summer](https://ritualcoffee.com/shop/coffee/goth-summer-seasonal-espresso/), as reported in earlier research; exact proportions have not been independently rechecked. This is blend composition, not inventory weight.
+
 ## 🔬 The dial-in loop
 
 ```mermaid
