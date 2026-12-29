@@ -64,12 +64,12 @@ Planning date: 2026-12-29. All six bags were reported sealed; storage temperatur
 |---:|---|---|---|
 | 1 | Goth Summer | Roasted Sep 15, 2026 | Open now; oldest confirmed roast |
 | 2 | Lagunetas | Roasted Sep 27, 2026 | Open next or freeze now |
-| 3 | Guji Hambela | Sep 29, 2026 on bag; date type uncertain | Check date type; open soon or freeze |
+| 3 | Guji Hambela | Roasted Sep 29, 2026 | Open soon or freeze |
 | 4 | Simony Geisha | Best before Oct 6, 2027 | Check roast date; freeze sealed or in airtight portions now if saving |
 | 5 | Frischer Wind | Best before Nov 3, 2027 | Check roast date; keep sealed or freeze |
-| TBD | Sommer | Roast date unknown | Check bag date before ranking |
+| TBD | Sommer | Best before Sep 23, 2027; roast date unknown | Check roast date before ranking; freeze if not using soon |
 
-The September coffees are already roughly three months past the reported dates. Freshness is not a safety expiration date. Best-before dates cannot establish roast dates or peak flavor. Light roasts often benefit from longer rest than darker roasts, but there is no universal peak window. Aim to finish opened bags within about 2–4 weeks for flavor, sooner if quality declines. Freeze airtight portions of beans not planned for near-term use; thaw sealed before opening or grind individual frozen doses if suitable. Avoid repeated thawing and condensation. Reorder when roast dates, storage and opening dates are confirmed.
+The three confirmed September roast dates are already roughly three months old. Goth Summer original bag weight: 10.5 oz (approximately 298 g). Freshness is not a safety expiration date. Best-before dates cannot establish roast dates or peak flavor. Light roasts often benefit from longer rest than darker roasts, but there is no universal peak window. Aim to finish opened bags within about 2–4 weeks for flavor, sooner if quality declines. Freeze airtight portions of beans not planned for near-term use; thaw sealed before opening or grind individual frozen doses if suitable. Avoid repeated thawing and condensation. Reorder when roast dates, storage and opening dates are confirmed.
 
 ## Suggested starting recipes
 
