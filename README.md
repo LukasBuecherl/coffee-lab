@@ -2,7 +2,7 @@
 
 > A little science, a lot of espresso.
 
-![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-1-lightgrey)
+![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-2-lightgrey)
 
 A personal laboratory for dialing in coffee, one delicious shot at a time.
 
@@ -100,7 +100,18 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**1 shot logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. Dose, yield, grind and flow used await confirmation. The yield reference chart below remains illustrative.
+**2 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Dose, yield, grind and flow used await confirmation. 
+
+```mermaid
+xychart-beta
+ title "La Fleur extraction times (n=2)"
+ x-axis ["001", "002"]
+ y-axis "Seconds" 0 --> 60
+ bar [53,18]
+ bar [44,14]
+```
+
+First series: machine timer; second series: scale timer. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
