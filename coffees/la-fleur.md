@@ -10,3 +10,5 @@
 - Shot 002 (outer 5, inner neutral): machine 18 s, scale 14 s; sour straight, drinkable with milk. Both shots confirmed at 18 g / 45 g / 93°C, paddle fully open. Next: outer 4.5. Peak pressure unknown.
 
 - Shot 003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour. Dose and other settings not reconfirmed. User reports timing varies when repeating the same shot; magnitude unknown. Next: repeat at 4.5 with controlled prep and matching yield.
+
+- Shot 004: same settings, outer 4.5; 18 g beans, 17.9 g grounds, machine 19 s, scale 13 s; side spraying. Yield and taste unreported. Channeling suspected, not confirmed. Next: test omitting distributor while holding recipe constant.
