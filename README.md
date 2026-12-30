@@ -101,7 +101,7 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**5 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Grind, distributor use, taste and spraying await confirmation. 
+**5 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Outer 4.5, no distributor, slight initial spraying (less than 004), still sour. Next: outer 4.25, no distributor, control ground dose. 
 
 ```mermaid
 xychart-beta
@@ -112,7 +112,7 @@ xychart-beta
  bar [44,14,15,13,17]
 ```
 
-First series: machine timer; second series: scale timer. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s and 6 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
+First series: machine timer; second series: scale timer. Shot 005 distributor omission coincided with reduced spraying, but dose differed from shot 004; causation unconfirmed. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s and 6 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
