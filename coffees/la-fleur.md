@@ -15,4 +15,4 @@
 
 - Shot 004 clarification: distributor used; stock Lelit bottomless portafilter confirmed. Shot 005 proposed without distributor.
 
-- Shot 005: 18 g whole beans, 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s; ratio 1:2.54. Net +0.2 g suggests possible grinder exchange or weighing error. Grind, distributor use, taste and spraying not yet confirmed.
+- Shot 005: 18 g whole beans, 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s; ratio 1:2.54. Net +0.2 g suggests possible grinder exchange or weighing error. Confirmed outer 4.5, no distributor, slight spraying only at beginning and less than shot 004, still sour. Reduced spraying is encouraging but dose differed. Next: outer 4.25, no distributor, target 18.0 g grounds and 46.8 g yield.
