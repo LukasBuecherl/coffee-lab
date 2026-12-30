@@ -84,7 +84,7 @@ The three confirmed September roast dates are already roughly three months old. 
 | Lagunetas | 18 | 40 | 1:2.22 | 93 | 25–35 |
 | Goth Summer | 17.5 | 30 | 1:1.71 | 92.2–93.3 | 30 |
 
-Starting targets only; La Fleur shot logged separately. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus baseline reported as outer 4 / inner neutral; actual shot setting pending confirmation.
+Starting targets only; La Fleur shot logged separately. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus baseline reported as outer 4 / inner neutral; shots 001 and 002 confirmed at outer 4 and 5 respectively.
 
 ## 🔬 The dial-in loop
 
@@ -100,18 +100,18 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**2 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Dose, yield, grind and flow used await confirmation. 
+**2 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Next: 4.5. 
 
 ```mermaid
 xychart-beta
  title "La Fleur extraction times (n=2)"
- x-axis ["001", "002"]
+ x-axis ["001 (4.0)", "002 (5.0)"]
  y-axis "Seconds" 0 --> 60
  bar [53,18]
  bar [44,14]
 ```
 
-First series: machine timer; second series: scale timer. The yield reference chart below remains illustrative.
+First series: machine timer; second series: scale timer. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s and 4 s. Peak pressure not reported. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
