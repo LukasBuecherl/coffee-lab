@@ -14,3 +14,5 @@
 - Shot 004: same settings, outer 4.5; 18 g beans, 17.9 g grounds, machine 19 s, scale 13 s; side spraying. Taste extremely sour; yield unreported. Channeling suspected, not confirmed. Next: test omitting distributor while holding recipe constant.
 
 - Shot 004 clarification: distributor used; stock Lelit bottomless portafilter confirmed. Shot 005 proposed without distributor.
+
+- Shot 005: 18 g whole beans, 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s; ratio 1:2.54. Net +0.2 g suggests possible grinder exchange or weighing error. Grind, distributor use, taste and spraying not yet confirmed.
