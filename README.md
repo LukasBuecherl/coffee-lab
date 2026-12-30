@@ -12,6 +12,7 @@ A personal laboratory for dialing in coffee, one delicious shot at a time.
 |---|---|
 | Espresso machine | Lelit Bianca V3 |
 | Grinder | Fellow Opus |
+| Upcoming grinder | Timemore Sculptor 064S Gen 2 — preordered, expected to ship late February 2027 |
 
 ## 🫘 Current coffee selection
 
