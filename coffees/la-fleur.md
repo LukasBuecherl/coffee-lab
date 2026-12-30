@@ -12,3 +12,5 @@
 - Shot 003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour. Dose and other settings not reconfirmed. User reports timing varies when repeating the same shot; magnitude unknown. Next: repeat at 4.5 with controlled prep and matching yield.
 
 - Shot 004: same settings, outer 4.5; 18 g beans, 17.9 g grounds, machine 19 s, scale 13 s; side spraying. Taste extremely sour; yield unreported. Channeling suspected, not confirmed. Next: test omitting distributor while holding recipe constant.
+
+- Shot 004 clarification: distributor used; stock Lelit bottomless portafilter confirmed. Shot 005 proposed without distributor.
