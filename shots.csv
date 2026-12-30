@@ -1,2 +1,3 @@
 shot_id,date,coffee,dose_g,yield_g,ratio,time_s,timing_convention,first_drop_s,grinder,outer_setting,internal_setting,temp_c,preinfusion,flow,peak_pressure_bar,basket,preparation,taste,body,aftertaste,rating,next_adjustment
 "001","2026-12-30","La Fleur","","","","53","machine from lever lift; scale 44 s","","Fellow Opus","","","","","","","18 g","WDT; distributor; spring-loaded tamper; 0.2 mm puck screen; post-shot puck mushy and wet","Very bitter straight; drinkable but bitter with milk","","","","Confirm dose/yield/grind/flow; then coarser grind"
+"002","2026-12-30","La Fleur","","","","18","machine from lever lift; scale 14 s","","Fellow Opus","","","","","","","","","Sour straight; drinkable with milk","","","","If outer 5 confirmed, try 4.5; hold other variables"
