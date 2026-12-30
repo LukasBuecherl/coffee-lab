@@ -1,6 +1,6 @@
 # Coffee profiles
 
-Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. No shots recorded.
+Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. One shot recorded; La Fleur is current priority.
 
 | Coffee | Origin | Status |
 |---|---|---|
@@ -10,3 +10,5 @@ Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. N
 | [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](guji-hambela.md) | Ethiopia, Guji, Hambela | Frozen 2026-12-29 |
 | [Four Barrel — El Salvador Lagunetas](lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Frozen 2026-12-29 |
 | [Ritual — Goth Summer](goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Not frozen |
+
+| [La Fleur](la-fleur.md) | Haiti and Ethiopia | Opened |
