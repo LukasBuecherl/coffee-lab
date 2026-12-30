@@ -101,7 +101,7 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**4 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Actual yield and taste unknown. Next: test omitting distributor. 
+**4 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Next: test omitting distributor. 
 
 ```mermaid
 xychart-beta
