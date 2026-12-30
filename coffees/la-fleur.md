@@ -6,3 +6,5 @@
 - Shot 001: machine 53 s, scale 44 s; very bitter straight, drinkable but bitter with milk. Next proposal: coarser grind, other variables unchanged.
 
 - Shot 001 additional observation: puck mushy and wet after extraction; cause unconfirmed.
+
+- Shot 002: machine 18 s, scale 14 s; sour straight, drinkable with milk. Actual dose, yield and grind unconfirmed. If outer 5 was used, propose 4.5 next.
