@@ -2,7 +2,7 @@
 
 > A little science, a lot of espresso.
 
-![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-3-lightgrey)
+![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-4-lightgrey)
 
 A personal laboratory for dialing in coffee, one delicious shot at a time.
 
@@ -101,18 +101,18 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**3 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Next: repeat at 4.5 to investigate user-reported timing variability. 
+**4 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Actual yield and taste unknown. Next: test omitting distributor. 
 
 ```mermaid
 xychart-beta
- title "La Fleur extraction times (n=3)"
- x-axis ["001 (4.0)", "003 (4.5)", "002 (5.0)"]
+ title "La Fleur extraction times (n=4)"
+ x-axis ["001 (4.0)", "003 (4.5)", "004 (4.5)", "002 (5.0)"]
  y-axis "Seconds" 0 --> 60
- bar [53,23,18]
- bar [44,15,14]
+ bar [53,23,19,18]
+ bar [44,15,13,14]
 ```
 
-First series: machine timer; second series: scale timer. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 8 s and 4 s (plot order). Peak pressure not reported. The yield reference chart below remains illustrative.
+First series: machine timer; second series: scale timer. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 8 s, 6 s and 4 s (plot order). Peak pressure not reported. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
