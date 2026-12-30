@@ -10,3 +10,5 @@
 - Previous manual paddle: half open until 4 bar, then fully open; new proposed baseline fully open throughout.
 - Timing: machine from lever lift; scale auto-start on weight detection. Difference estimates first drop delay, not programmed preinfusion.
 - Water: unknown.
+
+- Portafilter: stock Lelit bottomless (user confirmed); basket origin not separately confirmed.
