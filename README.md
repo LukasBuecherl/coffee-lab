@@ -2,7 +2,7 @@
 
 > A little science, a lot of espresso.
 
-![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-5-lightgrey)
+![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-6-lightgrey)
 
 A personal laboratory for dialing in coffee, one delicious shot at a time.
 
@@ -101,18 +101,18 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**5 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Outer 4.5, no distributor, slight initial spraying (less than 004), still sour. Next: outer 4.25, no distributor, control ground dose. 
+**6 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Outer 4.5, no distributor, slight initial spraying (less than 004), still sour. Shot #006: outer 4.25, 18 g beans / 17.7 g grounds, 45 g yield, machine 28 s, scale 23 s, no distributor or spraying, slightly sour but best so far. Next: test ratio 1:2.7 at same grind and matched ground dose. 
 
 ```mermaid
 xychart-beta
- title "La Fleur extraction times (n=5)"
- x-axis ["001", "002", "003", "004", "005"]
+ title "La Fleur extraction times (n=6)"
+ x-axis ["001", "002", "003", "004", "005", "006"]
  y-axis "Seconds" 0 --> 60
- bar [53,18,23,19,23]
- bar [44,14,15,13,17]
+ bar [53,18,23,19,23,28]
+ bar [44,14,15,13,17,23]
 ```
 
-First series: machine timer; second series: scale timer. Shot 005 distributor omission coincided with reduced spraying, but dose differed from shot 004; causation unconfirmed. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s and 6 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
+First series: machine timer; second series: scale timer. Shot 005 distributor omission coincided with reduced spraying, but dose differed from shot 004; causation unconfirmed. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s, 6 s and 5 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
@@ -133,6 +133,18 @@ flowchart TD
 ```
 
 Taste cues are hypotheses, not diagnoses. Check puck preparation and channeling first.
+
+### Grinder net weight differences
+
+```mermaid
+xychart-beta
+ title "Opus output minus input (n=3)"
+ x-axis ["004", "005", "006"]
+ y-axis "Grams" -0.4 --> 0.4
+ bar [-0.1,0.2,-0.3]
+```
+
+Net weight differences, not total retention. Scale error and exchange are possible.
 
 ## 📓 The notebook
 
