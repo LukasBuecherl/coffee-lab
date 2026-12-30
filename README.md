@@ -14,6 +14,10 @@ A personal laboratory for dialing in coffee, one delicious shot at a time.
 | Grinder | Fellow Opus |
 | Upcoming grinder | Timemore Sculptor 064S Gen 2 — preordered, expected to ship late February 2027 |
 
+## 💧 Brewing water
+
+Refrigerator-filtered tap water → ZeroWater → measured 0 ppm TDS → Third Wave Water Espresso Machine Profile → measured 45–50 ppm TDS. Actual mineral dose, hardness and alkalinity unconfirmed. See [water profile](water.md).
+
 ## 🫘 Current coffee selection
 
 **7 coffees · 5 frozen bags · 2 not frozen** (at inventory report)
