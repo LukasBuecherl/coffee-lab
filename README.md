@@ -134,7 +134,21 @@ flowchart TD
 
 Taste cues are hypotheses, not diagnoses. Check puck preparation and channeling first.
 
-### Grinder net weight differences
+## ⚙️ Grinder retention & consistency dashboard
+
+[Raw grinder measurements](grinder-retention.csv) · Paired measurements only; updated with each reported pair.
+
+| Metric | Fellow Opus | Timemore Sculptor 064S Gen 2 |
+|---|---:|---:|
+| Paired doses | 3 | — |
+| Beans in (g) | 54.0 | — |
+| Grounds out (g) | 53.8 | — |
+| Net loss (g) | 0.20 | — |
+| Mean absolute difference (g) | 0.20 | — |
+| Maximum absolute difference (g) | 0.30 | — |
+| Output recovery | 99.63% | — |
+
+### Per-dose weight difference — Fellow Opus
 
 ```mermaid
 xychart-beta
@@ -144,7 +158,28 @@ xychart-beta
  bar [-0.1,0.2,-0.3]
 ```
 
-Net weight differences, not total retention. Scale error and exchange are possible.
+### Cumulative net loss — Fellow Opus
+
+```mermaid
+xychart-beta
+ title "Opus cumulative input minus output (n=3)"
+ x-axis ["Start", "004", "005", "006"]
+ y-axis "Grams" -0.2 --> 0.4
+ line [0,0.1,-0.1,0.2]
+```
+
+### Ground dose consistency — Fellow Opus
+
+```mermaid
+xychart-beta
+ title "Opus whole beans vs ground output (n=3)"
+ x-axis ["004", "005", "006"]
+ y-axis "Grams" 17.5 --> 18.5
+ line [18,18,18]
+ line [17.9,18.2,17.7]
+```
+
+First series: whole beans; second: ground output. Net differences are not total internal retention. Scale uncertainty, exchange, unmeasured doses and purges may affect results. Cumulative values cover measured pairs only. Keep separate series for each grinder after the upgrade; do not reset Opus history.
 
 ## 📓 The notebook
 
@@ -153,6 +188,7 @@ Net weight differences, not total retention. Scale error and exchange are possib
 - [Water](water.md)
 - [Coffee profiles](coffees/README.md)
 - [Shot data](shots.csv)
+- [Grinder measurements](grinder-retention.csv)
 - [Proven recipes](recipes/README.md)
 - [Experiments](experiments/README.md)
 - [Shot template](templates/shot.md)
