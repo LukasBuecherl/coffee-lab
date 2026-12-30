@@ -2,7 +2,7 @@
 
 > A little science, a lot of espresso.
 
-![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-0-lightgrey)
+![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-1-lightgrey)
 
 A personal laboratory for dialing in coffee, one delicious shot at a time.
 
@@ -15,7 +15,7 @@ A personal laboratory for dialing in coffee, one delicious shot at a time.
 
 ## 🫘 Current coffee selection
 
-**6 coffees · 5 roasters · 5 frozen bags · 1 not frozen** (at inventory report)
+**7 coffees · 5 frozen bags · 2 not frozen** (at inventory report)
 
 | Coffee | Origin | Status |
 |---|---|---|
@@ -56,6 +56,8 @@ pie showData
 
 Source: [Ritual Goth Summer](https://ritualcoffee.com/shop/coffee/goth-summer-seasonal-espresso/), as reported in earlier research; exact proportions have not been independently rechecked. This is blend composition, not inventory weight.
 
+Opened [La Fleur](coffees/la-fleur.md) is the current brewing priority; excluded from roaster chart because roaster unconfirmed.
+
 ## 🗓️ Freshness & opening queue
 
 Planning date: 2026-12-29. Five bags were frozen on 2026-12-29; Goth Summer remains unfrozen. Opening not confirmed. Priority now guides thawing, not urgency for frozen bags.
@@ -82,7 +84,7 @@ The three confirmed September roast dates are already roughly three months old. 
 | Lagunetas | 18 | 40 | 1:2.22 | 93 | 25–35 |
 | Goth Summer | 17.5 | 30 | 1:1.71 | 92.2–93.3 | 30 |
 
-Starting targets only; no shots tested. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus settings TBD from actual shots.
+Starting targets only; La Fleur shot logged separately. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus baseline reported as outer 4 / inner neutral; actual shot setting pending confirmation.
 
 ## 🔬 The dial-in loop
 
@@ -98,7 +100,7 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**0 shots logged.** This reference chart is illustrative, not measured data.
+**1 shot logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. Dose, yield, grind and flow used await confirmation. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
