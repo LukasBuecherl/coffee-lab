@@ -19,4 +19,4 @@
 
 - Shot 006: outer 4.25, 18 g beans, 17.7 g grounds, 45 g yield (1:2.54), machine 28 s, scale 23 s, no distributor, no spraying, slightly sour but best so far. Candidate baseline, not yet validated. Next: test 1:2.7 ratio with same grind and matched ground dose. Other machine settings not separately reconfirmed.
 
-- Shot 007 (2026-12-31): outer 4.25, 18 g beans, 18.4 g grinder output, removed 0.4 g to dose 18 g; same puck prep as 006; yield 49.1 g (1:2.73), machine 28 s, scale 24 s. Taste, spraying and water recipe not reported.
+- Shot 007 (2026-12-31): outer 4.25, 18 g beans, 18.4 g grinder output, removed 0.4 g to dose 18 g; same puck prep as 006; yield 49.1 g (1:2.73), machine 28 s, scale 24 s. Taste better than 006, less sour but still a tiny bit sour; no visible channeling; original 45–50 ppm water confirmed. New candidate best shot. Next proposed experiment: 94°C, same grind, 18 g puck dose, 49.1 g yield, same prep and water. Previous shot temperature not separately reconfirmed.
