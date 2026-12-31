@@ -2,7 +2,7 @@
 
 > A little science, a lot of espresso.
 
-![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-7-lightgrey)
+![Espresso](https://img.shields.io/badge/espresso-in%20progress-795548) ![Shots](https://img.shields.io/badge/logged%20shots-8-lightgrey)
 
 A personal laboratory for dialing in coffee, one delicious shot at a time.
 
@@ -105,18 +105,18 @@ flowchart LR
 
 ## 📊 Extraction dashboard
 
-**7 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Outer 4.5, no distributor, slight initial spraying (less than 004), still sour. Shot #006: outer 4.25, 18 g beans / 17.7 g grounds, 45 g yield, machine 28 s, scale 23 s, no distributor or spraying, slightly sour but best so far. Shot #007: outer 4.25, 18 g beans / 18.4 g grinder output, corrected puck dose 18 g, yield 49.1 g (1:2.73), machine 28 s, scale 24 s, same puck prep. Taste better than 006, less sour but still slightly sour; no visible channeling; original 45–50 ppm water confirmed. New candidate best shot 007. Next: proposed 94°C, hold other variables. 
+**8 shots logged.** La Fleur #001: machine 53 s, scale 44 s, very bitter. #002: machine 18 s, scale 14 s, sour. Both: 18 g in, 45 g out, 93°C, inner neutral, paddle fully open. Outer settings 4 and 5 respectively. Shot #003: outer 4.5, yield 46.8 g, machine 23 s, scale 15 s, sour; dose and other settings not reconfirmed. Shot #004: repeat at 4.5, 18 g beans / 17.9 g grounds, machine 19 s, scale 13 s; side spraying reported. Taste extremely sour; actual yield unknown. Shot #005: 18 g beans / 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s. Outer 4.5, no distributor, slight initial spraying (less than 004), still sour. Shot #006: outer 4.25, 18 g beans / 17.7 g grounds, 45 g yield, machine 28 s, scale 23 s, no distributor or spraying, slightly sour but best so far. Shot #007: outer 4.25, 18 g beans / 18.4 g grinder output, corrected puck dose 18 g, yield 49.1 g (1:2.73), machine 28 s, scale 24 s, same puck prep. Taste better than 006, less sour but still slightly sour; no visible channeling; original 45–50 ppm water confirmed. New candidate best shot 007. Shot #008: 94°C, outer 4.25 (Beanie nominal 850 µm, user-reported), 18.1 g beans / 18.2 g output / 18 g puck, machine 21 s, scale 18 s, no distributor, flow open, massive spraying. User suspects uneven grounds after WDT and tapping. Yield and taste pending. Repeat 94°C with even distribution. 
 
 ```mermaid
 xychart-beta
- title "La Fleur extraction times (n=7)"
- x-axis ["001", "002", "003", "004", "005", "006", "007"]
+ title "La Fleur extraction times (n=8)"
+ x-axis ["001", "002", "003", "004", "005", "006", "007", "008"]
  y-axis "Seconds" 0 --> 60
- bar [53,18,23,19,23,28,28]
- bar [44,14,15,13,17,23,24]
+ bar [53,18,23,19,23,28,28,21]
+ bar [44,14,15,13,17,23,24,18]
 ```
 
-First series: machine timer; second series: scale timer. Shot 005 distributor omission coincided with reduced spraying, but dose differed from shot 004; causation unconfirmed. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s, 6 s, 5 s and 4 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
+First series: machine timer; second series: scale timer. Shot 005 distributor omission coincided with reduced spraying, but dose differed from shot 004; causation unconfirmed. Target machine time 25–35 s. First-drop estimates (timer difference): 9 s, 4 s, 8 s, 6 s, 6 s, 5 s, 4 s and 3 s (chronological order). Peak pressure not reported. The yield reference chart below remains illustrative.
 
 ```mermaid
 xychart-beta
@@ -144,43 +144,43 @@ Taste cues are hypotheses, not diagnoses. Check puck preparation and channeling 
 
 | Metric | Fellow Opus | Timemore Sculptor 064S Gen 2 |
 |---|---:|---:|
-| Paired doses | 4 | — |
-| Beans in (g) | 72.0 | — |
-| Grounds out (g) | 72.2 | — |
-| Net loss (g) | -0.20 | — |
-| Mean absolute difference (g) | 0.25 | — |
+| Paired doses | 5 | — |
+| Beans in (g) | 90.1 | — |
+| Grounds out (g) | 90.4 | — |
+| Net loss (g) | -0.30 | — |
+| Mean absolute difference (g) | 0.22 | — |
 | Maximum absolute difference (g) | 0.40 | — |
-| Output recovery | 100.28% | — |
+| Output recovery | 100.33% | — |
 
 ### Per-dose weight difference — Fellow Opus
 
 ```mermaid
 xychart-beta
- title "Opus output minus input (n=4)"
- x-axis ["004", "005", "006", "007"]
+ title "Opus output minus input (n=5)"
+ x-axis ["004", "005", "006", "007", "008"]
  y-axis "Grams" -0.4 --> 0.4
- bar [-0.1,0.2,-0.3,0.4]
+ bar [-0.1,0.2,-0.3,0.4,0.1]
 ```
 
 ### Cumulative net loss — Fellow Opus
 
 ```mermaid
 xychart-beta
- title "Opus cumulative input minus output (n=4)"
- x-axis ["Start", "004", "005", "006", "007"]
- y-axis "Grams" -0.2 --> 0.4
- line [0,0.1,-0.1,0.2,-0.2]
+ title "Opus cumulative input minus output (n=5)"
+ x-axis ["Start", "004", "005", "006", "007", "008"]
+ y-axis "Grams" -0.4 --> 0.4
+ line [0,0.1,-0.1,0.2,-0.2,-0.3]
 ```
 
 ### Ground dose consistency — Fellow Opus
 
 ```mermaid
 xychart-beta
- title "Opus whole beans vs ground output (n=4)"
- x-axis ["004", "005", "006", "007"]
+ title "Opus whole beans vs ground output (n=5)"
+ x-axis ["004", "005", "006", "007", "008"]
  y-axis "Grams" 17.5 --> 18.5
- line [18,18,18,18]
- line [17.9,18.2,17.7,18.4]
+ line [18,18,18,18,18.1]
+ line [17.9,18.2,17.7,18.4,18.2]
 ```
 
 First series: whole beans; second: ground output before any dose correction. Shot 007: 0.4 g removed after weighing output. Net differences are not total internal retention. Scale uncertainty, exchange, unmeasured doses and purges may affect results. Cumulative values cover measured pairs only. Keep separate series for each grinder after the upgrade; do not reset Opus history.
