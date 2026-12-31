@@ -18,3 +18,5 @@
 - Shot 005: 18 g whole beans, 18.2 g grounds, 46.3 g yield, machine 23 s, scale 17 s; ratio 1:2.54. Net +0.2 g suggests possible grinder exchange or weighing error. Confirmed outer 4.5, no distributor, slight spraying only at beginning and less than shot 004, still sour. Reduced spraying is encouraging but dose differed. Next: outer 4.25, no distributor, target 18.0 g grounds and 46.8 g yield.
 
 - Shot 006: outer 4.25, 18 g beans, 17.7 g grounds, 45 g yield (1:2.54), machine 28 s, scale 23 s, no distributor, no spraying, slightly sour but best so far. Candidate baseline, not yet validated. Next: test 1:2.7 ratio with same grind and matched ground dose. Other machine settings not separately reconfirmed.
+
+- Shot 007 (2026-12-31): outer 4.25, 18 g beans, 18.4 g grinder output, removed 0.4 g to dose 18 g; same puck prep as 006; yield 49.1 g (1:2.73), machine 28 s, scale 24 s. Taste, spraying and water recipe not reported.
