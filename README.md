@@ -20,7 +20,7 @@ Refrigerator-filtered tap water → ZeroWater → measured 0 ppm TDS → Third W
 
 ## 🫘 Current coffee selection
 
-**7 remaining coffees · 5 frozen bags · 1 not frozen · 1 storage unknown · 1 finished** (2027-01-01)
+**7 remaining coffees · 6 frozen bags · 1 not frozen · 1 finished** (2027-01-01)
 
 | Coffee | Origin | Status |
 |---|---|---|
@@ -30,7 +30,7 @@ Refrigerator-filtered tap water → ZeroWater → measured 0 ppm TDS → Third W
 | [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](coffees/guji-hambela.md) | Ethiopia, Guji, Hambela | Frozen 2026-12-29 |
 | [Four Barrel — El Salvador Lagunetas](coffees/lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Frozen 2026-12-29 |
 | [Ritual — Goth Summer](coffees/goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Not frozen |
-| [Even — Quitupamba](coffees/quitupamba.md) | Colombia, Nariño | Gift; storage and opening unknown |
+| [Even — Quitupamba](coffees/quitupamba.md) | Colombia, Nariño | Frozen 2027-01-01; opening unknown |
 
 ```mermaid
 pie showData
@@ -63,7 +63,7 @@ pie showData
 
 Source: [Ritual Goth Summer](https://ritualcoffee.com/shop/coffee/goth-summer-seasonal-espresso/), as reported in earlier research; exact proportions have not been independently rechecked. This is blend composition, not inventory weight.
 
-[La Fleur](coffees/la-fleur.md) finished 2027-01-01 after 11 shots. Preferred candidate #010; repeatability unresolved. Goth Summer recommended next; opening not confirmed.
+[La Fleur](coffees/la-fleur.md) finished 2027-01-01 after 11 shots. Preferred candidate #010; repeatability unresolved. Goth Summer selected next; opening not confirmed.
 
 ## 🗓️ Freshness & opening queue
 
@@ -72,7 +72,7 @@ Planning date: 2026-12-29. Five bags were frozen on 2026-12-29; Goth Summer rema
 | Priority | Coffee | Date evidence | Suggested action |
 |---:|---|---|---|
 | 1 | Goth Summer | Roasted Sep 15, 2026 | Open now; oldest confirmed roast |
-| Next if unfrozen | Quitupamba | Stamped Nov 5, 2026 (date type unconfirmed) | Freeze if not brewing soon; storage pending |
+| 2 (proposed) | Quitupamba | Stamped Nov 5, 2026 (date type unconfirmed) | Frozen 2027-01-01; thaw after Goth Summer |
 | 2 | Lagunetas | Roasted Sep 27, 2026 | Thaw next after Goth Summer |
 | 3 | Guji Hambela | Roasted Sep 29, 2026 | Keep frozen until needed |
 | 4 | Simony Geisha | Best before Oct 6, 2027 | Keep frozen; reserve for grinder upgrade if desired |
