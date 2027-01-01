@@ -1,6 +1,6 @@
 # Coffee profiles
 
-Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. One shot recorded; La Fleur is current priority.
+Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. Eleven La Fleur shots recorded; bag finished 2027-01-01. Goth Summer recommended next.
 
 | Coffee | Origin | Status |
 |---|---|---|
@@ -11,4 +11,4 @@ Five bags frozen on 2026-12-29; Goth Summer not frozen. Opening not confirmed. O
 | [Four Barrel — El Salvador Lagunetas](lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Frozen 2026-12-29 |
 | [Ritual — Goth Summer](goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Not frozen |
 
-| [La Fleur](la-fleur.md) | Haiti and Ethiopia | Opened |
+| [La Fleur](la-fleur.md) | Haiti and Ethiopia | Finished 2027-01-01 |
