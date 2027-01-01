@@ -25,4 +25,4 @@
 
 - Shot 009 (2026-12-31): 18.1 g whole and ground in, outer 4.25, 94°C, 50.3 g yield (1:2.78), machine 28 s, scale 22 s. Taste: very drinkable. Candidate recipe; some spraying reported; water and exact prep not reconfirmed.
 
-- Shot 010 (2026-12-31): 18.1 g whole, 18 g ground in, everything same as 009 (94°C, outer 4.25), 49.2 g yield (1:2.73), machine 34 s, scale 27 s. Taste and spraying pending. Ground in interpreted as grinder output; no removal reported.
+- Shot 010 (2026-12-31): 18.1 g whole, 18 g ground in, everything same as 009 (94°C, outer 4.25), 49.2 g yield (1:2.73), machine 34 s, scale 27 s. Taste described as mellow, no bitterness, tang not sour at tip of tongue. Preferred candidate based on taste; spraying pending; repeat unchanged. Ground in interpreted as grinder output; no removal reported.
