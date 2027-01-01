@@ -4,3 +4,4 @@ shot_id,date,grinder,beans_in_g,grounds_out_g,output_minus_input_g,cumulative_ne
 006,2026-12-30,Fellow Opus,18,17.7,-0.3,0.2
 007,2026-12-31,Fellow Opus,18,18.4,0.4,-0.2
 008,2026-12-31,Fellow Opus,18.1,18.2,0.1,-0.3
+009,2026-12-31,Fellow Opus,18.1,18.1,0,-0.3
