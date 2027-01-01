@@ -23,4 +23,4 @@
 
 - Shot 008: 94°C, outer 4.25, 18.1 g beans, 18.2 g output, 18 g puck, no distributor, flow open, machine 21 s, scale 18 s, massive spraying. User suspects uneven grounds after WDT and settling tap. Yield 49.9 g (1:2.77); taste sour; temperature experiment confounded. Repeat with level distribution.
 
-- Shot 009 (2026-12-31): 18.1 g whole and ground in, outer 4.25, 94°C, 50.3 g yield (1:2.78), machine 28 s, scale 22 s. Taste, channeling, water and prep not reconfirmed.
+- Shot 009 (2026-12-31): 18.1 g whole and ground in, outer 4.25, 94°C, 50.3 g yield (1:2.78), machine 28 s, scale 22 s. Taste: very drinkable. Candidate recipe; channeling, water and prep not reconfirmed.
