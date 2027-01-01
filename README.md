@@ -20,7 +20,7 @@ Refrigerator-filtered tap water → ZeroWater → measured 0 ppm TDS → Third W
 
 ## 🫘 Current coffee selection
 
-**6 remaining coffees · 5 frozen bags · 1 not frozen · 1 finished** (2027-01-01)
+**7 remaining coffees · 5 frozen bags · 1 not frozen · 1 storage unknown · 1 finished** (2027-01-01)
 
 | Coffee | Origin | Status |
 |---|---|---|
@@ -30,6 +30,7 @@ Refrigerator-filtered tap water → ZeroWater → measured 0 ppm TDS → Third W
 | [MY Coffee — Ethiopia Guji 1 Anaerobic Hambela](coffees/guji-hambela.md) | Ethiopia, Guji, Hambela | Frozen 2026-12-29 |
 | [Four Barrel — El Salvador Lagunetas](coffees/lagunetas.md) | El Salvador, Lagunetas, Chalatenango | Frozen 2026-12-29 |
 | [Ritual — Goth Summer](coffees/goth-summer.md) | Blend; earlier lookup reported Costa Rica, Ethiopia, Mexico | Not frozen |
+| [Even — Quitupamba](coffees/quitupamba.md) | Colombia, Nariño | Gift; storage and opening unknown |
 
 ```mermaid
 pie showData
@@ -39,6 +40,7 @@ pie showData
  "MY Coffee" : 1
  "Four Barrel" : 1
  "Ritual" : 1
+ "Even" : 1
 ```
 
 Counts are bags, not remaining grams. See individual profiles for label details and verification caveats.
@@ -70,6 +72,7 @@ Planning date: 2026-12-29. Five bags were frozen on 2026-12-29; Goth Summer rema
 | Priority | Coffee | Date evidence | Suggested action |
 |---:|---|---|---|
 | 1 | Goth Summer | Roasted Sep 15, 2026 | Open now; oldest confirmed roast |
+| Next if unfrozen | Quitupamba | Stamped Nov 5, 2026 (date type unconfirmed) | Freeze if not brewing soon; storage pending |
 | 2 | Lagunetas | Roasted Sep 27, 2026 | Thaw next after Goth Summer |
 | 3 | Guji Hambela | Roasted Sep 29, 2026 | Keep frozen until needed |
 | 4 | Simony Geisha | Best before Oct 6, 2027 | Keep frozen; reserve for grinder upgrade if desired |
@@ -88,6 +91,7 @@ The three confirmed September roast dates are already roughly three months old. 
 | Guji Hambela | 18 | 45 | 1:2.50 | 94 | 25–35 |
 | Lagunetas | 18 | 40 | 1:2.22 | 93 | 25–35 |
 | Goth Summer | 17.5 | 30 | 1:1.71 | 92.2–93.3 | 30 |
+| Quitupamba | 18 | 45 | 1:2.50 | 94 | 25–35 |
 
 Starting targets only; La Fleur completed. Goth Summer proposed initial Opus setting: outer 4.25, inner neutral, 93°C, 17.5 g / 30 g, 25–30 s machine time; untested. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus baseline reported as outer 4 / inner neutral; shots 001 and 002 confirmed at outer 4 and 5 respectively.
 
