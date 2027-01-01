@@ -28,3 +28,7 @@
 - Shot 010 (2026-12-31): 18.1 g whole, 18 g ground in, everything same as 009 (94°C, outer 4.25), 49.2 g yield (1:2.73), machine 34 s, scale 27 s. Taste described as mellow, no bitterness, tang not sour at tip of tongue. Preferred candidate based on taste; spraying pending; repeat unchanged. Ground in interpreted as grinder output; no removal reported.
 
 - Shot 011 (2027-01-01): 18.1 g beans, 18.1 g grinder output, 18 g puck, outer 4.25, 94°C, no distributor, some spraying, 50.2 g yield (1:2.79), machine 25 s, scale 19 s, sour. Water, flow and inner setting not separately reconfirmed. Shot 010 remains preferred taste candidate; repeatability not established.
+
+## Final assessment — 2027-01-01
+
+Bag finished, user confirmed after shot 011. Eleven shots recorded. Preferred candidate #010: 18 g / 49.2 g / 94°C / outer 4.25 (nominal 850 µm assuming neutral inner) / machine 34 s / scale 27 s; mellow, no bitterness, tang not sour. Repeatability unresolved; proposed no-tap experiment not performed. No remaining beans.
