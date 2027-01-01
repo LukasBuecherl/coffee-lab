@@ -18,3 +18,7 @@
 - Time: 30 s
 
 Starting targets only; no shots tested. Assume suitable basket capacity. Time from pump activation, including any preinfusion (Ritual's timing convention not confirmed). Start with consistent puck prep, paddle open, normal pressure around 9 bar; adjust grind to reach target yield and taste. Goth Summer uses the previously reported roaster recipe (not independently rechecked); others are assistant suggestions. For sour/thin shots consider finer grind or longer yield; for bitter/drying shots consider shorter yield or coarser grind, checking channeling first. Change one variable at a time. Opus settings TBD from actual shots.
+
+## Next dial-in proposal — 2027-01-01
+
+Next recommended coffee after La Fleur finished; opening not confirmed. Start 17.5 g / 30 g / 93°C / outer 4.25 inner neutral (nominal 850 µm), machine 25–30 s, paddle fully open, no distributor, unchanged water. Proposed only; grind and timing convention unvalidated.
