@@ -22,3 +22,5 @@ Starting targets only; no shots tested. Assume suitable basket capacity. Time fr
 ## Next dial-in proposal — 2027-01-01
 
 Next recommended coffee after La Fleur finished; opening not confirmed. Start 17.5 g / 30 g / 93°C / outer 4.25 inner neutral (nominal 850 µm), machine 25–30 s, paddle fully open, no distributor, unchanged water. Proposed only; grind and timing convention unvalidated.
+
+User selected Goth Summer for next brew on 2027-01-01. Shot 012 planned, not yet pulled. Quitupamba frozen. Starting recipe unchanged; usual puck screen and level WDT proposed.
